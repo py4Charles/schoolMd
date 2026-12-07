@@ -302,5 +302,3 @@ Two goal groups:
 - Kernel loads; system runs
 
 ---
-
-If you want, I can turn this into **flashcards**, a **one-page cheat sheet**, or a **practice quiz with answers**.
